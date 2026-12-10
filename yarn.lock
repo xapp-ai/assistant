@@ -6507,6 +6507,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@types/aws-lambda@npm:8.10.165":
+  version: 8.10.165
+  resolution: "@types/aws-lambda@npm:8.10.165"
+  checksum: 53c27a654b1ef99ff2ef5162a06e0dbc4ca8e1b24530cf4fe3dce8a6762d82753e98fdae8b0c61208f6f7dd5270897ed7bb3911d1bd833de89c6bbaf54a443eb
+  languageName: node
+  linkType: hard
+
 "@types/aws-lambda@npm:^0.0.33":
   version: 0.0.33
   resolution: "@types/aws-lambda@npm:0.0.33"
@@ -7528,7 +7535,7 @@ __metadata:
     "@babel/core": 7.26.0
     "@babel/preset-env": 7.26.0
     "@babel/preset-typescript": 7.26.0
-    "@types/aws-lambda": 8.10.145
+    "@types/aws-lambda": 8.10.165
     "@types/chai": 4.3.20
     "@types/cors": 2.8.17
     "@types/express": 5.0.0
